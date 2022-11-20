@@ -1,4 +1,4 @@
-# Old Opera Wiki [🖊️] 
+# Old Opera Wiki [🖊️] Outdated Version
 
 _______________________________-
 
@@ -10,7 +10,9 @@ ______________________________________
 
 # How does this Wiki work? [❓] 
 
-Well, you can go as far as GitHub says you can go, I guess.
+# UPDATED VERSION
+
+The Wiki Works as if you would read a document, right? But, you would be reading a interesting document! (ooh) [💯]
 
 # How does the Wiki work?
 

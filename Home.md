@@ -4,7 +4,7 @@ _______________________________-
 
 [📝] First, what is Old Opera?
 
-[🥇] Well, the old opera project is a repository ran by 5GIGABYTE (aka. Alkaline Open-Source Software) and MalwareWatch. We take my time getting all the programs into GitHub for people to download.
+[🥇] Well, the old opera project is a repository ran by 5GIGABYTE (aka. Alkaline Open-Source Software). We take my time getting all the programs into GitHub for people to download.
 
 ______________________________________
 
